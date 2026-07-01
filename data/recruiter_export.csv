@@ -1,0 +1,4 @@
+name,email,phone,current_company,title
+"jane doe",JANE.DOE@gmail.com,"(555) 123-4567",TechCorp,Software Engineer
+"John Smith",john.smith@yahoo.com,"+44 20 7946 0958",FinanceSoft,Product Manager
+"Alice Johnson",alice.j@outlook.com,1-800-555-0199,"Alpha Inc.","Data Scientist"

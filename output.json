@@ -1,0 +1,55 @@
+[
+  {
+    "candidate_id": "cand_16179d7c",
+    "full_name": "Jane Doe",
+    "primary_email": "jane.doe@example.com",
+    "phone": "+15551234567",
+    "skills": [
+      "Docker",
+      "Express",
+      "Frameworks",
+      "Python",
+      "React"
+    ],
+    "years_experience": 6.0,
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "overall_confidence": 0.87
+  },
+  {
+    "candidate_id": "cand_1b2f303d",
+    "full_name": "John Smith",
+    "primary_email": "john.smith@yahoo.com",
+    "phone": "+442079460958",
+    "skills": null,
+    "years_experience": 10.0,
+    "location": {
+      "city": "London",
+      "region": "UK",
+      "country": null
+    },
+    "overall_confidence": 0.7
+  },
+  {
+    "candidate_id": "cand_7c3cdff0",
+    "full_name": "Alice Johnson",
+    "primary_email": "alice.j@outlook.com",
+    "phone": "+18005550199",
+    "skills": [
+      "Pandas",
+      "Python",
+      "SQL",
+      "Scikit-Learn"
+    ],
+    "years_experience": null,
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "overall_confidence": 0.83
+  }
+]

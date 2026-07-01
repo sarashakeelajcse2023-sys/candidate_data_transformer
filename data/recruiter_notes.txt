@@ -1,0 +1,16 @@
+Recruiter Notes - Q2 Hiring Cycle
+
+Jane Doe Notes:
+Met with Jane. She mentioned she currently lives in San Francisco, CA.
+Has around 6 years of experience in total.
+Primary stack: python, reactjs, sql.
+Direct contact: jane.doe@example.com / +1-555-123-4567.
+Currently works as Senior Software Engineer at Tech Corp. She was previously at WebAgency.
+She has a GitHub profile: github.com/janedoe.
+
+John Smith Notes:
+Contacted John Smith. He is based in London, UK.
+Email: john.smith@yahoo.com
+Phone: +44 20 7946 0958
+He is a Product Manager at FinanceSoft since Jan 2021. He has 10 years of experience.
+Skills: Agile, Scrum, Product Strategy.

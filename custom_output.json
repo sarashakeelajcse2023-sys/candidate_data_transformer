@@ -1,0 +1,206 @@
+[
+  {
+    "candidate_id": "cand_16179d7c",
+    "full_name": "Jane Doe",
+    "primary_email": "jane.doe@example.com",
+    "overall_confidence": 0.87,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats.json",
+        "method": "corroborated_x3"
+      },
+      {
+        "field": "headline",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "resume.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "links.github",
+        "source": "resume.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "ats.json, recruiter_export.csv, recruiter_notes.txt, resume.txt",
+        "method": "union_2_value(s)_from_4_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "ats.json, recruiter_export.csv, recruiter_notes.txt, resume.txt",
+        "method": "union_1_value(s)_from_4_source(s)"
+      },
+      {
+        "field": "skills.Python",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.React",
+        "source": "ats.json, resume.txt",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "skills.Docker",
+        "source": "ats.json, resume.txt",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "skills.Frameworks",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Express",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.TechCorp",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Tech Corp",
+        "source": "ats.json, recruiter_notes.txt, resume.txt",
+        "method": "merged_similar_jobs_x3"
+      },
+      {
+        "field": "experience.Jan 2022",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.WebAgency",
+        "source": "resume.txt",
+        "method": "single_source"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_1b2f303d",
+    "full_name": "John Smith",
+    "primary_email": "john.smith@yahoo.com",
+    "overall_confidence": 0.7,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_export.csv",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_export.csv",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv, recruiter_notes.txt",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "union_1_value(s)_from_1_source(s)"
+      },
+      {
+        "field": "experience.FinanceSoft",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.FinanceSoft",
+        "source": "recruiter_notes.txt",
+        "method": "single_source"
+      }
+    ]
+  },
+  {
+    "candidate_id": "cand_7c3cdff0",
+    "full_name": "Alice Johnson",
+    "primary_email": "alice.j@outlook.com",
+    "overall_confidence": 0.83,
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "headline",
+        "source": "ats.json",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "ats.json",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "ats.json, recruiter_export.csv",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "ats.json, recruiter_export.csv",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "skills.Python",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.SQL",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Pandas",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Scikit-Learn",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Alpha Inc.",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Alpha Inc",
+        "source": "ats.json",
+        "method": "single_source"
+      }
+    ]
+  }
+]

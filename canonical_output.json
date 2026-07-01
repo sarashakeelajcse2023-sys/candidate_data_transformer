@@ -1,0 +1,396 @@
+[
+  {
+    "candidate_id": "cand_16179d7c",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com",
+      "jane.doe@gmail.com"
+    ],
+    "phones": [
+      "+15551234567"
+    ],
+    "location": {
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/janedoe",
+      "github": "https://github.com/janedoe",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Senior Software Engineer",
+    "years_experience": 6.0,
+    "skills": [
+      {
+        "name": "Docker",
+        "confidence": 0.9,
+        "sources": [
+          "ats.json",
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Express",
+        "confidence": 0.6,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Frameworks",
+        "confidence": 0.6,
+        "sources": [
+          "resume.txt"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.85,
+        "sources": [
+          "ats.json"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.9,
+        "sources": [
+          "ats.json",
+          "resume.txt"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Tech Corp",
+        "title": "Senior Software Engineer",
+        "start": "2022-01",
+        "end": "Present",
+        "summary": "Led frontend migration to React and backend services in Python\nExtracted from recruiter notes"
+      },
+      {
+        "company": "WebAgency",
+        "title": "Software Developer",
+        "start": "2019-06",
+        "end": "2021-12",
+        "summary": "- Developed client-facing applications using React and Node.js."
+      },
+      {
+        "company": "TechCorp",
+        "title": "Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": "Current position from recruiter CSV export"
+      },
+      {
+        "company": "Jan 2022",
+        "title": "Present",
+        "start": null,
+        "end": null,
+        "summary": "- Architected React frontend and Python microservices.\n- Improved pipeline performance by 40%."
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats.json",
+        "method": "corroborated_x3"
+      },
+      {
+        "field": "headline",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "links.linkedin",
+        "source": "resume.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "links.github",
+        "source": "resume.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "ats.json, recruiter_export.csv, recruiter_notes.txt, resume.txt",
+        "method": "union_2_value(s)_from_4_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "ats.json, recruiter_export.csv, recruiter_notes.txt, resume.txt",
+        "method": "union_1_value(s)_from_4_source(s)"
+      },
+      {
+        "field": "skills.Python",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.React",
+        "source": "ats.json, resume.txt",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "skills.Docker",
+        "source": "ats.json, resume.txt",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "skills.Frameworks",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Express",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.TechCorp",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Tech Corp",
+        "source": "ats.json, recruiter_notes.txt, resume.txt",
+        "method": "merged_similar_jobs_x3"
+      },
+      {
+        "field": "experience.Jan 2022",
+        "source": "resume.txt",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.WebAgency",
+        "source": "resume.txt",
+        "method": "single_source"
+      }
+    ],
+    "overall_confidence": 0.87
+  },
+  {
+    "candidate_id": "cand_1b2f303d",
+    "full_name": "John Smith",
+    "emails": [
+      "john.smith@yahoo.com"
+    ],
+    "phones": [
+      "+442079460958"
+    ],
+    "location": {
+      "city": "London",
+      "region": "UK",
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Product Manager",
+    "years_experience": 10.0,
+    "skills": [],
+    "experience": [
+      {
+        "company": "FinanceSoft",
+        "title": "He  Product Manager",
+        "start": "2021-01",
+        "end": null,
+        "summary": "Extracted from recruiter notes"
+      },
+      {
+        "company": "FinanceSoft",
+        "title": "Product Manager",
+        "start": null,
+        "end": null,
+        "summary": "Current position from recruiter CSV export"
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter_export.csv",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_export.csv",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "years_experience",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "recruiter_notes.txt",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_export.csv, recruiter_notes.txt",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_export.csv",
+        "method": "union_1_value(s)_from_1_source(s)"
+      },
+      {
+        "field": "experience.FinanceSoft",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.FinanceSoft",
+        "source": "recruiter_notes.txt",
+        "method": "single_source"
+      }
+    ],
+    "overall_confidence": 0.7
+  },
+  {
+    "candidate_id": "cand_7c3cdff0",
+    "full_name": "Alice Johnson",
+    "emails": [
+      "alice.j@outlook.com"
+    ],
+    "phones": [
+      "+18005550199"
+    ],
+    "location": {
+      "city": "Austin",
+      "region": "TX",
+      "country": "US"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Scientist I",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Pandas",
+        "confidence": 0.85,
+        "sources": [
+          "ats.json"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.85,
+        "sources": [
+          "ats.json"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.85,
+        "sources": [
+          "ats.json"
+        ]
+      },
+      {
+        "name": "Scikit-Learn",
+        "confidence": 0.85,
+        "sources": [
+          "ats.json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Alpha Inc",
+        "title": "Data Scientist I",
+        "start": "2020-06",
+        "end": "2023-08",
+        "summary": "Built machine learning models for predictive maintenance"
+      },
+      {
+        "company": "Alpha Inc.",
+        "title": "Data Scientist",
+        "start": null,
+        "end": null,
+        "summary": "Current position from recruiter CSV export"
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats.json",
+        "method": "corroborated_x2"
+      },
+      {
+        "field": "headline",
+        "source": "ats.json",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "location",
+        "source": "ats.json",
+        "method": "highest_confidence"
+      },
+      {
+        "field": "emails",
+        "source": "ats.json, recruiter_export.csv",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "phones",
+        "source": "ats.json, recruiter_export.csv",
+        "method": "union_1_value(s)_from_2_source(s)"
+      },
+      {
+        "field": "skills.Python",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.SQL",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Pandas",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "skills.Scikit-Learn",
+        "source": "ats.json",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Alpha Inc.",
+        "source": "recruiter_export.csv",
+        "method": "single_source"
+      },
+      {
+        "field": "experience.Alpha Inc",
+        "source": "ats.json",
+        "method": "single_source"
+      }
+    ],
+    "overall_confidence": 0.83
+  }
+]

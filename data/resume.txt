@@ -1,0 +1,27 @@
+JANE DOE
+Software Engineer
+Email: jane.doe@example.com
+Phone: 555-123-4567
+GitHub: https://github.com/janedoe
+LinkedIn: https://linkedin.com/in/janedoe
+
+SUMMARY
+Passionate full-stack developer with 5+ years of experience building scalable web applications.
+
+EXPERIENCE
+Tech Corp | Senior Software Engineer
+Jan 2022 - Present
+- Architected React frontend and Python microservices.
+- Improved pipeline performance by 40%.
+
+WebAgency | Software Developer
+June 2019 - Dec 2021
+- Developed client-facing applications using React and Node.js.
+
+EDUCATION
+University of California, Berkeley
+B.S. in Computer Science (Graduated 2019)
+
+SKILLS
+Programming: Python, JavaScript, SQL
+Frameworks: ReactJS, Express, Docker
